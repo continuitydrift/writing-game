@@ -1,0 +1,8 @@
+# requirements.txt - Dependencies for the writing game
+# Install with: pip install -r requirements.txt
+
+# Textual - Modern TUI (Text User Interface) framework
+# Used for creating rich terminal-based UIs with widgets and layouts
+textual>=0.40.0
+
+# No additional dependencies needed for SQLite (built into Python standard library)
