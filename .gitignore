@@ -1,44 +1,55 @@
-```
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
 .env
 .env.local
 .env.*
 
-# Build artifacts
-build/
-dist/
-*.egg
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
 *.egg-info/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
 *.so
+*.a
+*.out
 
-# Testing
-.coverage
-htmlcov/
-.coverage.*
-.nox/
-.tox/
-
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 *.tmp
 
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+.git/
+
 # Coverage
 coverage/
-```
+htmlcov/
+.coverage
+
+# Testing
+.mypy_cache/
+.pytest_cache/
